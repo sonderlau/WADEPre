@@ -40,7 +40,8 @@
 
 ## 📢 News
 
-- (🔥 New) [2026-05-17] **Rejected** by KDD AI4S Track (2026 Feb Cycle)
+- (🔥 New) [2026-12-02] **Rejected** by AAAI 2027
+- [2026-05-17] **Rejected** by KDD AI4S Track (2026 Feb Cycle)
 - [2026-02-03] Our paper is now available on arXiv.
 
 
