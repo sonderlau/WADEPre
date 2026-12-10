@@ -21,19 +21,18 @@
 
 
 
-*Authors*: Baitian Liu [1], Haiping Zhang [1], Huiling Yuan [2, 3], Dongjing Wang [1], Ying Li [4], Feng Chen [4], Hao Wu [1, *]
+*Authors*: Baitian Liu [1, 2, 3],  Huiling Yuan [2, 3, *]
 
 
 <details>
 
 <summary>Affiliations</summary>
 
-> 1. Department of Computer Science and Technology, Hangzhou Dianzi University, Hangzhou, Zhejiang  Province, China
+> 1. Department of Atmospheric Science, Nanjing University, Nanjing, China
 > 2. State Key Laboratory of Severe Weather Meteorological Science and Technology, Nanjing University, Nanjing, China
 > 3. Key Laboratory of Mesoscale Severe Weather, Ministry of Education, and School of Atmospheric Sciences, Nanjing University, Nanjing, China
-> 4. Zhejiang Institute of Meteorological Sciences, Hangzhou, Zhejiang Province, China
 > 
->*Corresponding author: Hao Wu
+>*Corresponding author: Huiling Yuan
 
 </details>
 
@@ -42,7 +41,7 @@
 
 - (🔥 New) [2026-12-02] **Rejected** by AAAI 2027
 - [2026-05-17] **Rejected** by KDD AI4S Track (2026 Feb Cycle)
-- [2026-02-03] Our paper is now available on arXiv.
+
 
 
 
@@ -50,6 +49,7 @@
 <details>
 
 <summary>History news</summary>
+- [2026-02-03] Our paper is now available on arXiv.
 - [2026-02-02] Paper submitted to KDD 2026 and is currently under review.
 - [2026-01-23] Utility functions updated.
 - [2025-11-17] Repository initiated.
